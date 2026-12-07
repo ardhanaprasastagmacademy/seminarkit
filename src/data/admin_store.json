@@ -591,6 +591,20 @@
   },
   "inquiries": [
     {
+      "id": "c1475caa-c2b9-4b50-af6a-cd433344ab98",
+      "nama": "Ardhanaaa Prasasta",
+      "no_wa": "62867253722",
+      "perusahaan": "Google",
+      "email": "ardhanaprasasta@gmail.com",
+      "produk_diminati": "Buku Agenda Softcover Doff A5",
+      "jumlah": 100,
+      "tanggal_dibutuhkan": "2026-11-18",
+      "pesan": "Konsultasi kebutuhan seminar kit kantor",
+      "status": "baru",
+      "source_page": "/kontak",
+      "created_at": "2026-12-07T15:06:53.656Z"
+    },
+    {
       "id": "702757bc-79f2-4a3f-8032-888d3c9ad72e",
       "nama": "Ardhanaaa Prasasta",
       "no_wa": "62867253722",
